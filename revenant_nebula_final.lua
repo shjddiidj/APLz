@@ -1,4 +1,3 @@
--- This file has been deobfuscated using Hurricane https://discord.com/invite/AbeurBzKXe
 	pcall(function()
 		local setfflag_ = setfflag or set_fflag or setfastflag or getgenv and getgenv().setfflag
 		if typeof(setfflag_) ~= "function" then
